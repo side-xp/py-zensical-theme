@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v1.1.2 (2026-12-10)
+
+### Bug Fixes
+
+- Lower minimum Python version
+  ([`612a3f7`](https://github.com/side-xp/py-zensical-theme/commit/612a3f71f3cf9e03410ddd628fc4ac3baa0b6b95))
+
+
 ## v1.1.1 (2026-11-25)
 
 ### Bug Fixes
