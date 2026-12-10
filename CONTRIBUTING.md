@@ -12,7 +12,7 @@ This project is a custom [Zensical](https://zensical.org) theme. The documentati
 
 Before you start, make sure you have the following tools installed:
 
-- [**Python 3.14 or later**](https://www.python.org/downloads)
+- [**Python 3.11 or later**](https://www.python.org/downloads)
     - On Windows, tick *"Add python.exe to PATH"* in the installer so the `python` and `pip` commands are available from any terminal.
 - [**Git**](https://git-scm.com/downloads)
 
