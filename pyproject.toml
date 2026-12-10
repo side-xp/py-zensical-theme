@@ -8,7 +8,7 @@ version = "1.1.1"
 description = "Sideways Experiments brand theme for Zensical documentation sites"
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.14"
+requires-python = ">=3.11"
 authors = [{ name = "Hubert Grossin", email = "contact@sideways-experiments.com" }]
 # Zensical is still pre-1.0, so minor releases may break the templates this theme overrides. The upper bound keeps
 # consumers on a tested range; raise it only after checking the theme against the next minor release.
